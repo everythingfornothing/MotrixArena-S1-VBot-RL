@@ -1,0 +1,44 @@
+{
+  "spawn_counts": {
+    "start": 384,
+    "rough_front": 192,
+    "rough_bottleneck": 192,
+    "top": 256
+  },
+  "y_ranges_world_m": {
+    "rough_front": [
+      -1.5,
+      -0.52
+    ],
+    "rough_bottleneck": [
+      0.1,
+      0.9
+    ],
+    "top": [
+      5.8296284675598145,
+      6.3296284675598145
+    ]
+  },
+  "banks": {
+    "rough_front": {
+      "candidates": 768,
+      "accepted": 681,
+      "minimum_clearance_m": 0.00799994170665741,
+      "validated_control_steps": 22
+    },
+    "rough_bottleneck": {
+      "candidates": 768,
+      "accepted": 736,
+      "minimum_clearance_m": 0.007999956607818604,
+      "validated_control_steps": 22
+    },
+    "top": {
+      "candidates": 768,
+      "accepted": 764,
+      "minimum_clearance_m": 0.007999839924963448,
+      "validated_control_steps": 22
+    }
+  },
+  "batch_minimum_rough_clearance_m": 0.007999839924963448,
+  "validated_batch_steps": 2
+}

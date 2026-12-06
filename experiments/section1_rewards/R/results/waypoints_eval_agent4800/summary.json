@@ -1,0 +1,90 @@
+{
+  "checkpoint": "/home/asus/MotrixArena-S1/experiments/section1_rewards/R/results/stage3_20261205-225123/training/ppo/checkpoints/agent_4800.pt",
+  "bonus_zones": [
+    {
+      "name": "Bonus-02",
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "points": 4
+    },
+    {
+      "name": "Bonus-05",
+      "xy": [
+        0.0,
+        4.399157524108887
+      ],
+      "points": 2
+    }
+  ],
+  "success_rule": "Bonus-02 (+4) + Bonus-05 (+2) + official_platform_stable_1.0s",
+  "original_1x": {
+    "start_64": {
+      "count": 64,
+      "entered_rough": 64,
+      "to_2m": 59,
+      "to_3m": 55,
+      "reached_ramp": 53,
+      "visited_bonus_02": 64,
+      "visited_bonus_05": 53,
+      "visited_both_bonuses": 53,
+      "entered_stop_zone": 53,
+      "hold_05s": 38,
+      "success_both_bonuses_and_1s_stop": 32,
+      "falls": 11,
+      "timeouts": 21,
+      "median_hold_s": 0.96,
+      "stop_zone_median_gyro_rad_s": 1.5255180597305298
+    },
+    "top_64": {
+      "seed": 90715,
+      "count": 64,
+      "entered_rough": 64,
+      "to_2m": 64,
+      "to_3m": 64,
+      "reached_ramp": 64,
+      "visited_bonus_02": 0,
+      "visited_bonus_05": 0,
+      "visited_both_bonuses": 0,
+      "entered_stop_zone": 64,
+      "hold_05s": 44,
+      "success_both_bonuses_and_1s_stop": 0,
+      "success_stable_1s": 38,
+      "max_hold_s": 1.0,
+      "median_hold_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 1.6207584738731384,
+      "falls": 0,
+      "timeouts": 26,
+      "gait": {
+        "evaluated_episodes": 64,
+        "mean_forward_mps": 0.18568344932282344,
+        "diag_2_fraction": 0.2264451814079106,
+        "ipsi_pace_fraction": 0.008131591424165172,
+        "pair_bound_fraction": 0.021149961973484045,
+        "three_foot_fraction": 0.10167244655987048,
+        "four_foot_fraction": 0.5978878375607468,
+        "bad_support_fraction": 0.07399453447147203,
+        "foot_z_diag_corr": -0.022404992011646568,
+        "foot_z_ipsi_corr": -0.2805571171400333,
+        "foot_z_lr_corr": 0.5667924695764215,
+        "swing_lift_mean_cm": 3.5222869608551264,
+        "swing_lift_p95_cm": 7.6614235723391175,
+        "swing_lift_mean_cm_by_foot": [
+          4.892609994858503,
+          6.442651256918907,
+          1.0638027843087912,
+          1.6900838073343039
+        ],
+        "swing_lift_p95_cm_by_foot": [
+          10.717272862792015,
+          10.8017006367445,
+          3.5198978409171104,
+          5.606822948902845
+        ],
+        "action_clipped_fraction": 0.07563025786398314,
+        "torque_saturated_fraction": 0.2655126433358056
+      }
+    }
+  }
+}

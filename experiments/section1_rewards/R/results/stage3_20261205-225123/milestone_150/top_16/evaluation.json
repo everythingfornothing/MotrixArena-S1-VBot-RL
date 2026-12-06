@@ -1,0 +1,469 @@
+{
+  "height_fraction": 1.0,
+  "seed": 90715,
+  "count": 16,
+  "entered_rough": 16,
+  "depth_1m": 16,
+  "to_2m": 16,
+  "to_3m": 16,
+  "reached_ramp": 16,
+  "entered_stop_zone": 16,
+  "hold_01s": 14,
+  "hold_05s": 9,
+  "success_stable_1s": 9,
+  "max_hold_s": 1.0,
+  "median_hold_s": 1.0,
+  "stop_zone_median_gyro_rad_s": 1.5309106409549713,
+  "stop_zone_median_linvel_mps": 0.06851361691951752,
+  "falls": 0,
+  "timeouts": 7,
+  "median_max_y_m": 7.722567081451416,
+  "median_forward_gain_m": 1.556220293045044,
+  "gait": {
+    "evaluated_episodes": 16,
+    "mean_forward_mps": 0.14019945985637605,
+    "diag_2_fraction": 0.19767877894956803,
+    "ipsi_pace_fraction": 0.005818821459180447,
+    "pair_bound_fraction": 0.011807487567407725,
+    "three_foot_fraction": 0.045169324585503184,
+    "four_foot_fraction": 0.7252342164699499,
+    "bad_support_fraction": 0.03191767999497885,
+    "foot_z_diag_corr": 0.42862384629811767,
+    "foot_z_ipsi_corr": 0.20927405336414645,
+    "foot_z_lr_corr": 0.6679963720739053,
+    "swing_lift_mean_cm": 3.2654629396274686,
+    "swing_lift_p95_cm": 7.409098498523235,
+    "swing_lift_mean_cm_by_foot": [
+      4.421628087759018,
+      4.8914909809827805,
+      1.4552604742348194,
+      2.2934722155332565
+    ],
+    "swing_lift_p95_cm_by_foot": [
+      9.341968595981598,
+      10.040550529956818,
+      4.226137340068817,
+      6.027737528085709
+    ],
+    "action_clipped_fraction": 0.05577156785548895,
+    "torque_saturated_fraction": 0.2267011839044847
+  },
+  "episodes": [
+    {
+      "start": 0,
+      "start_xyz": [
+        0.11304247379302979,
+        6.16233491897583,
+        1.4181336164474487
+      ],
+      "final_xyz": [
+        -0.09459372609853745,
+        7.712518692016602,
+        1.566667914390564
+      ],
+      "max_y_m": 7.719046115875244,
+      "forward_gain_m": 1.556711196899414,
+      "min_goal_m": 0.1308773010969162,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 0.931755781173706,
+      "stop_zone_median_linvel_mps": 0.06889509037137032,
+      "elapsed_s": 8.15,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    },
+    {
+      "start": 1,
+      "start_xyz": [
+        -0.04466170817613602,
+        6.009025573730469,
+        1.3752851486206055
+      ],
+      "final_xyz": [
+        -0.12506121397018433,
+        7.7699971199035645,
+        1.5678242444992065
+      ],
+      "max_y_m": 7.7699971199035645,
+      "forward_gain_m": 1.7609715461730957,
+      "min_goal_m": 0.13373108208179474,
+      "entered_stop_zone": true,
+      "longest_stable_s": 0.1,
+      "stop_zone_median_gyro_rad_s": 2.3182451725006104,
+      "stop_zone_median_linvel_mps": 0.07084264606237411,
+      "elapsed_s": 40.0,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": true,
+      "success": false
+    },
+    {
+      "start": 2,
+      "start_xyz": [
+        -0.11082802712917328,
+        6.096813201904297,
+        1.400418758392334
+      ],
+      "final_xyz": [
+        -0.09387862682342529,
+        7.783202648162842,
+        1.5671885013580322
+      ],
+      "max_y_m": 7.784101486206055,
+      "forward_gain_m": 1.6872882843017578,
+      "min_goal_m": 0.10373446345329285,
+      "entered_stop_zone": true,
+      "longest_stable_s": 0.12,
+      "stop_zone_median_gyro_rad_s": 2.4185588359832764,
+      "stop_zone_median_linvel_mps": 0.07223403453826904,
+      "elapsed_s": 40.0,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": true,
+      "success": false
+    },
+    {
+      "start": 3,
+      "start_xyz": [
+        -0.21115262806415558,
+        5.908545970916748,
+        1.3518861532211304
+      ],
+      "final_xyz": [
+        -0.08493740111589432,
+        7.735244274139404,
+        1.565381646156311
+      ],
+      "max_y_m": 7.735925197601318,
+      "forward_gain_m": 1.8273792266845703,
+      "min_goal_m": 0.1267804354429245,
+      "entered_stop_zone": true,
+      "longest_stable_s": 0.42,
+      "stop_zone_median_gyro_rad_s": 2.6502816677093506,
+      "stop_zone_median_linvel_mps": 0.08055634796619415,
+      "elapsed_s": 40.0,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": true,
+      "success": false
+    },
+    {
+      "start": 4,
+      "start_xyz": [
+        0.414037823677063,
+        6.324350357055664,
+        1.4703062772750854
+      ],
+      "final_xyz": [
+        -0.10993590205907822,
+        7.7731757164001465,
+        1.5673261880874634
+      ],
+      "max_y_m": 7.773888111114502,
+      "forward_gain_m": 1.449537754058838,
+      "min_goal_m": 0.1233847588300705,
+      "entered_stop_zone": true,
+      "longest_stable_s": 0.15,
+      "stop_zone_median_gyro_rad_s": 2.409712553024292,
+      "stop_zone_median_linvel_mps": 0.07273374125361443,
+      "elapsed_s": 40.0,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": true,
+      "success": false
+    },
+    {
+      "start": 5,
+      "start_xyz": [
+        -0.36609166860580444,
+        6.152641296386719,
+        1.4218871593475342
+      ],
+      "final_xyz": [
+        -0.13552351295948029,
+        7.778684139251709,
+        1.5675649642944336
+      ],
+      "max_y_m": 7.7790937423706055,
+      "forward_gain_m": 1.6264524459838867,
+      "min_goal_m": 0.1283353865146637,
+      "entered_stop_zone": true,
+      "longest_stable_s": 0.07,
+      "stop_zone_median_gyro_rad_s": 2.3949832916259766,
+      "stop_zone_median_linvel_mps": 0.07218801975250244,
+      "elapsed_s": 40.0,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": true,
+      "success": false
+    },
+    {
+      "start": 6,
+      "start_xyz": [
+        -0.42281901836395264,
+        5.980288982391357,
+        1.3761451244354248
+      ],
+      "final_xyz": [
+        -0.09290089458227158,
+        7.741472244262695,
+        1.5649224519729614
+      ],
+      "max_y_m": 7.741741180419922,
+      "forward_gain_m": 1.7614521980285645,
+      "min_goal_m": 0.1280842423439026,
+      "entered_stop_zone": true,
+      "longest_stable_s": 0.12,
+      "stop_zone_median_gyro_rad_s": 2.6179986000061035,
+      "stop_zone_median_linvel_mps": 0.07913965731859207,
+      "elapsed_s": 40.0,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": true,
+      "success": false
+    },
+    {
+      "start": 7,
+      "start_xyz": [
+        0.2931986153125763,
+        6.194116592407227,
+        1.4313390254974365
+      ],
+      "final_xyz": [
+        -0.0029787467792630196,
+        7.705056190490723,
+        1.5658683776855469
+      ],
+      "max_y_m": 7.705056190490723,
+      "forward_gain_m": 1.510939598083496,
+      "min_goal_m": 0.12462581694126129,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 1.1540103554725647,
+      "stop_zone_median_linvel_mps": 0.05357080511748791,
+      "elapsed_s": 5.08,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    },
+    {
+      "start": 8,
+      "start_xyz": [
+        0.07005123794078827,
+        6.24699068069458,
+        1.439849853515625
+      ],
+      "final_xyz": [
+        -0.09555667638778687,
+        7.7717742919921875,
+        1.5672404766082764
+      ],
+      "max_y_m": 7.77314567565918,
+      "forward_gain_m": 1.5261549949645996,
+      "min_goal_m": 0.10916262120008469,
+      "entered_stop_zone": true,
+      "longest_stable_s": 0.09,
+      "stop_zone_median_gyro_rad_s": 2.3971657752990723,
+      "stop_zone_median_linvel_mps": 0.0721953734755516,
+      "elapsed_s": 40.0,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": true,
+      "success": false
+    },
+    {
+      "start": 9,
+      "start_xyz": [
+        -0.10780420899391174,
+        6.134738445281982,
+        1.4105660915374756
+      ],
+      "final_xyz": [
+        -0.045476581901311874,
+        7.690467834472656,
+        1.5668253898620605
+      ],
+      "max_y_m": 7.690467834472656,
+      "forward_gain_m": 1.5557293891906738,
+      "min_goal_m": 0.14641861617565155,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 0.46716445684432983,
+      "stop_zone_median_linvel_mps": 0.04351857677102089,
+      "elapsed_s": 5.0200000000000005,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    },
+    {
+      "start": 10,
+      "start_xyz": [
+        0.04009688273072243,
+        6.202968597412109,
+        1.4272570610046387
+      ],
+      "final_xyz": [
+        0.0008597511914558709,
+        7.7098612785339355,
+        1.5641226768493652
+      ],
+      "max_y_m": 7.7098612785339355,
+      "forward_gain_m": 1.5068926811218262,
+      "min_goal_m": 0.11986485868692398,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 0.8220677375793457,
+      "stop_zone_median_linvel_mps": 0.05167678743600845,
+      "elapsed_s": 4.86,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    },
+    {
+      "start": 11,
+      "start_xyz": [
+        0.2893102765083313,
+        6.289142608642578,
+        1.4571641683578491
+      ],
+      "final_xyz": [
+        0.011222436092793941,
+        7.703502178192139,
+        1.5649161338806152
+      ],
+      "max_y_m": 7.703502178192139,
+      "forward_gain_m": 1.4143595695495605,
+      "min_goal_m": 0.12670771777629852,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 0.30772049725055695,
+      "stop_zone_median_linvel_mps": 0.04984244331717491,
+      "elapsed_s": 4.8100000000000005,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    },
+    {
+      "start": 12,
+      "start_xyz": [
+        -0.4707571566104889,
+        5.999134063720703,
+        1.382407546043396
+      ],
+      "final_xyz": [
+        -0.10397854447364807,
+        7.6883463859558105,
+        1.5657589435577393
+      ],
+      "max_y_m": 7.699352264404297,
+      "forward_gain_m": 1.7002182006835938,
+      "min_goal_m": 0.1542544960975647,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 1.0760770440101624,
+      "stop_zone_median_linvel_mps": 0.06813214346766472,
+      "elapsed_s": 8.34,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    },
+    {
+      "start": 13,
+      "start_xyz": [
+        -0.34052714705467224,
+        5.996709823608398,
+        1.3787211179733276
+      ],
+      "final_xyz": [
+        -0.09357872605323792,
+        7.709927082061768,
+        1.5632864236831665
+      ],
+      "max_y_m": 7.713603496551514,
+      "forward_gain_m": 1.7168936729431152,
+      "min_goal_m": 0.13586300611495972,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 0.9531289935112,
+      "stop_zone_median_linvel_mps": 0.06638164073228836,
+      "elapsed_s": 8.77,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    },
+    {
+      "start": 14,
+      "start_xyz": [
+        0.31714504957199097,
+        6.326986789703369,
+        1.468294382095337
+      ],
+      "final_xyz": [
+        -0.10701253265142441,
+        7.720760822296143,
+        1.5658947229385376
+      ],
+      "max_y_m": 7.726088047027588,
+      "forward_gain_m": 1.3991012573242188,
+      "min_goal_m": 0.1408967226743698,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 0.776414155960083,
+      "stop_zone_median_linvel_mps": 0.06260659545660019,
+      "elapsed_s": 10.540000000000001,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    },
+    {
+      "start": 15,
+      "start_xyz": [
+        -0.30065643787384033,
+        6.246766567230225,
+        1.4459004402160645
+      ],
+      "final_xyz": [
+        -0.0901840552687645,
+        7.699779510498047,
+        1.5632853507995605
+      ],
+      "max_y_m": 7.713200092315674,
+      "forward_gain_m": 1.4664335250854492,
+      "min_goal_m": 0.13698318600654602,
+      "entered_stop_zone": true,
+      "longest_stable_s": 1.0,
+      "stop_zone_median_gyro_rad_s": 1.907810926437378,
+      "stop_zone_median_linvel_mps": 0.06505567952990532,
+      "elapsed_s": 13.72,
+      "fell": false,
+      "outside": false,
+      "wall_contact": false,
+      "timed_out": false,
+      "success": true
+    }
+  ]
+}

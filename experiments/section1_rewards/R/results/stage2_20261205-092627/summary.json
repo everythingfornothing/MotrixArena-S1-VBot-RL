@@ -1,0 +1,238 @@
+{
+  "checkpoint": "training/ppo/checkpoints/agent_7200.pt",
+  "updates": 150,
+  "flat_8s": {
+    "height_fraction": 0.0,
+    "seed": 2026,
+    "count": 16,
+    "duration_s": 8.0,
+    "survived": 16,
+    "passed_walking": 16,
+    "median_forward_gain_m": 4.888450622558594,
+    "median_max_y_m": 2.5106043815612793,
+    "gait": {
+      "evaluated_episodes": 16,
+      "mean_forward_mps": 0.6093630008399487,
+      "diag_2_fraction": 0.6637500000000001,
+      "ipsi_pace_fraction": 0.01125,
+      "pair_bound_fraction": 0.051916666666666667,
+      "three_foot_fraction": 0.0815,
+      "four_foot_fraction": 0.00041666666666666664,
+      "bad_support_fraction": 0.2543333333333333,
+      "foot_z_diag_corr": 0.15337999899987467,
+      "foot_z_ipsi_corr": -0.593771640275556,
+      "foot_z_lr_corr": -0.0420375513668333,
+      "swing_lift_mean_cm": 4.171726692467928,
+      "swing_lift_p95_cm": 7.964476831257343,
+      "swing_lift_mean_cm_by_foot": [
+        5.637128919363022,
+        5.09875226020813,
+        1.9041647911071777,
+        4.046860799193382
+      ],
+      "swing_lift_p95_cm_by_foot": [
+        10.206611275672913,
+        9.742796659469604,
+        4.430050075054169,
+        7.478449314832687
+      ],
+      "action_clipped_fraction": 0.2016388888888889,
+      "torque_saturated_fraction": 0.45338194444444446
+    }
+  },
+  "medium_050_40s": {
+    "height_fraction": 0.5,
+    "seed": 2026,
+    "count": 16,
+    "entered_rough": 16,
+    "depth_1m": 16,
+    "to_2m": 16,
+    "to_3m": 16,
+    "reached_ramp": 16,
+    "success": 16,
+    "falls": 0,
+    "timeouts": 0,
+    "median_max_y_m": 7.532456874847412,
+    "median_forward_gain_m": 9.899631023406982,
+    "gait": {
+      "evaluated_episodes": 16,
+      "mean_forward_mps": 0.5578036457300186,
+      "diag_2_fraction": 0.6068540073439845,
+      "ipsi_pace_fraction": 0.029854119268642974,
+      "pair_bound_fraction": 0.05944122819612567,
+      "three_foot_fraction": 0.12050044851362826,
+      "four_foot_fraction": 0.006108531579266874,
+      "bad_support_fraction": 0.26653701256312035,
+      "foot_z_diag_corr": -0.2579015450944597,
+      "foot_z_ipsi_corr": -0.6892290257012098,
+      "foot_z_lr_corr": 0.2791427509624469,
+      "swing_lift_mean_cm": 4.310730528086424,
+      "swing_lift_p95_cm": 8.754817835986614,
+      "swing_lift_mean_cm_by_foot": [
+        7.129251301288605,
+        6.518303573131561,
+        1.3431459292769432,
+        2.2522213086485863
+      ],
+      "swing_lift_p95_cm_by_foot": [
+        11.0,
+        11.0,
+        5.291312217712402,
+        7.727959126234055
+      ],
+      "action_clipped_fraction": 0.20498937910771492,
+      "torque_saturated_fraction": 0.4566033526256182
+    }
+  },
+  "original_1x": {
+    "start_64": {
+      "count": 64,
+      "entered_rough": 64,
+      "depth_1m": 53,
+      "to_2m": 47,
+      "to_3m": 43,
+      "reached_ramp": 43,
+      "success": 43,
+      "falls": 21,
+      "timeouts": 0,
+      "median_max_y_m": 7.530228614807129,
+      "median_forward_gain_m": 9.864649772644043,
+      "gait_seed2026": {
+        "evaluated_episodes": 16,
+        "mean_forward_mps": 0.4365724939852953,
+        "diag_2_fraction": 0.4658370132786677,
+        "ipsi_pace_fraction": 0.05833057285622339,
+        "pair_bound_fraction": 0.064645036829895,
+        "three_foot_fraction": 0.20457807276038337,
+        "four_foot_fraction": 0.033525276304560474,
+        "bad_support_fraction": 0.29605963765638843,
+        "foot_z_diag_corr": -0.2986455474077221,
+        "foot_z_ipsi_corr": -0.47021010781642303,
+        "foot_z_lr_corr": 0.191451120610735,
+        "swing_lift_mean_cm": 4.277953179553151,
+        "swing_lift_p95_cm": 9.658781379461288,
+        "swing_lift_mean_cm_by_foot": [
+          6.420740246772766,
+          6.154101639986038,
+          1.6471598371863365,
+          2.8898109942674637
+        ],
+        "swing_lift_p95_cm_by_foot": [
+          11.0,
+          11.0,
+          7.053985595703125,
+          9.581139922142029
+        ],
+        "action_clipped_fraction": 0.19922242241748814,
+        "torque_saturated_fraction": 0.4613747030885963
+      }
+    },
+    "rough_64": {
+      "height_fraction": 1.0,
+      "seed": 90714,
+      "count": 64,
+      "entered_rough": 64,
+      "depth_1m": 64,
+      "to_2m": 59,
+      "to_3m": 51,
+      "reached_ramp": 49,
+      "success": 49,
+      "falls": 15,
+      "timeouts": 0,
+      "median_max_y_m": 7.530637979507446,
+      "median_forward_gain_m": 7.1035730838775635,
+      "gait": {
+        "evaluated_episodes": 64,
+        "mean_forward_mps": 0.3821348047131323,
+        "diag_2_fraction": 0.42373051907521847,
+        "ipsi_pace_fraction": 0.061473111463176786,
+        "pair_bound_fraction": 0.07323940455322966,
+        "three_foot_fraction": 0.23732261114173459,
+        "four_foot_fraction": 0.057405249665004744,
+        "bad_support_fraction": 0.2815416201180422,
+        "foot_z_diag_corr": -0.3170775511500161,
+        "foot_z_ipsi_corr": -0.5197850206060767,
+        "foot_z_lr_corr": 0.2874935100700637,
+        "swing_lift_mean_cm": 4.318784951600098,
+        "swing_lift_p95_cm": 9.334525629478906,
+        "swing_lift_mean_cm_by_foot": [
+          6.592263028491288,
+          5.802660206953685,
+          2.4093250706791878,
+          2.4708915002762324
+        ],
+        "swing_lift_p95_cm_by_foot": [
+          10.588702131062746,
+          10.192018545809246,
+          8.126743368804455,
+          8.430638472239176
+        ],
+        "action_clipped_fraction": 0.19837329941921972,
+        "torque_saturated_fraction": 0.4546601963120285
+      },
+      "crossed_2m_from_before": {
+        "eligible": 49,
+        "crossed": 44
+      }
+    }
+  },
+  "stage1_zero_shot_reference": {
+    "start_64": {
+      "count": 64,
+      "entered_rough": 58,
+      "depth_1m": 2,
+      "to_2m": 0,
+      "to_3m": 0,
+      "reached_ramp": 0,
+      "success": 0,
+      "falls": 64,
+      "timeouts": 0,
+      "median_max_y_m": -1.3692692518234253,
+      "median_forward_gain_m": 1.0246386528015137
+    },
+    "rough_64": {
+      "height_fraction": 1.0,
+      "seed": 90714,
+      "count": 64,
+      "entered_rough": 64,
+      "depth_1m": 64,
+      "to_2m": 59,
+      "to_3m": 4,
+      "reached_ramp": 3,
+      "success": 3,
+      "falls": 59,
+      "timeouts": 2,
+      "median_max_y_m": 0.9162257313728333,
+      "median_forward_gain_m": 0.5234927833080292,
+      "gait": {
+        "evaluated_episodes": 64,
+        "mean_forward_mps": 0.206201201021031,
+        "diag_2_fraction": 0.11399829543861051,
+        "ipsi_pace_fraction": 0.08022923040512511,
+        "pair_bound_fraction": 0.1636866898369564,
+        "three_foot_fraction": 0.3570629072106911,
+        "four_foot_fraction": 0.13205813039943615,
+        "bad_support_fraction": 0.39688066695126223,
+        "foot_z_diag_corr": 0.07550098284801561,
+        "foot_z_ipsi_corr": 0.09041327684964764,
+        "foot_z_lr_corr": 0.3526517285901807,
+        "swing_lift_mean_cm": 4.400489330760032,
+        "swing_lift_p95_cm": 8.868019414928547,
+        "swing_lift_mean_cm_by_foot": [
+          4.628506171797949,
+          2.3217173113577787,
+          5.743588687852025,
+          4.908145152032375
+        ],
+        "swing_lift_p95_cm_by_foot": [
+          9.065350562807113,
+          6.20131498286801,
+          10.352960797026753,
+          9.85245131701231
+        ],
+        "action_clipped_fraction": 0.0966940182784633,
+        "torque_saturated_fraction": 0.453466315750736
+      }
+    }
+  }
+}

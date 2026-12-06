@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pdm-python
+runs/
+logs/
+.idea/
+.claude/
+node_modules/
+docs/build/

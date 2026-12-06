@@ -1,0 +1,75 @@
+{
+  "experiment": "R_stage2",
+  "parent_run": "R/results/stage1_20261204-222114",
+  "parent_checkpoint": "R/results/stage1_20261204-222114/training/ppo/checkpoints/agent_4800.pt",
+  "parent_checkpoint_sha256": "3d931cac6f2fa1e61b6ae870ce0c3b765826c85b30188184aad00d48a7f1f05d",
+  "updates": 150,
+  "check_interval": 50,
+  "cpu_threads": 10,
+  "num_envs": 1024,
+  "medium_envs": 256,
+  "medium_height_fraction": 0.5,
+  "full_spawn_counts": {
+    "start": 320,
+    "rough_front": 256,
+    "rough_bottleneck": 192
+  },
+  "full_y_bounds": {
+    "rough_front": [
+      -1.5,
+      -0.52
+    ],
+    "rough_bottleneck": [
+      0.1,
+      0.9
+    ]
+  },
+  "observation_dim": 332,
+  "action_scale": 0.25,
+  "hip_action_clip": 1.0,
+  "leg_action_clip": 2.0,
+  "action_filter_alpha": 0.4,
+  "posture_gate_deg": [
+    20.0,
+    45.0
+  ],
+  "foot_clearance_cap_m": 0.11,
+  "reward_weights": {
+    "tracking_goal_vel": 2.0,
+    "forward_progress": 1.0,
+    "tracking_yaw": 0.5,
+    "feet_air_time": 1.0,
+    "alive": 0.25,
+    "diagonal_gait": 0.6,
+    "bad_gait_sync": -0.6,
+    "foot_clearance": 0.8,
+    "lin_vel_z": -0.1,
+    "ang_vel_xy": -0.012,
+    "orientation": -0.5,
+    "torques": -1e-05,
+    "dof_vel": -5e-05,
+    "dof_acc": -1e-08,
+    "action_rate": -0.001,
+    "dof_pos_limits": -0.15,
+    "hip_pos": -0.12,
+    "default_leg_pose": -0.02,
+    "termination": -10.0,
+    "lateral_velocity": -0.5,
+    "yaw_rate_error": -0.1,
+    "stable_stop": 0.0
+  },
+  "model": {
+    "policy_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "value_hidden_layer_sizes": [
+      512,
+      256,
+      128
+    ],
+    "activation": "ELU",
+    "share_policy_value_features": false
+  }
+}

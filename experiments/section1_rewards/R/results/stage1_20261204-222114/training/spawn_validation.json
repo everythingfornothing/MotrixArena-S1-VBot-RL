@@ -1,0 +1,16 @@
+{
+  "flat": {
+    "num_envs": 512,
+    "min_foot_gap_m": -1.6763806343078613e-08,
+    "max_foot_gap_m": 5.774199962615967e-08,
+    "max_heading_deviation_deg": 0.5573229193687439,
+    "validated_control_steps": 2
+  },
+  "shallow": {
+    "num_envs": 512,
+    "min_foot_gap_m": -1.6763806343078613e-08,
+    "max_foot_gap_m": 5.774199962615967e-08,
+    "max_heading_deviation_deg": 0.5629919767379761,
+    "validated_control_steps": 2
+  }
+}
